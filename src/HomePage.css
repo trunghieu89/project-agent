@@ -1,0 +1,39 @@
+.home {
+  min-height: 100vh;
+  background: #f5f6f8;
+  color: #1f2328;
+}
+
+.home-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 24px;
+  background: #fff;
+  border-bottom: 1px solid #d8dee4;
+}
+
+.home-header h1 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.home-logout {
+  padding: 8px 16px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.home-logout:hover {
+  background: #f0f2f4;
+}
+
+.home-content {
+  max-width: 640px;
+  margin: 48px auto;
+  padding: 0 24px;
+  text-align: center;
+}
